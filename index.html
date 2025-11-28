@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galerie produits — Mouhamed Sene</title>
+  <meta name="description" content="Galerie produit avec hover effects, animations fade, et bascule thème clair/sombre. HTML/CSS/JS pur." />
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Mouhamed Sene</h1>
+      <div class="controls">
+        <button id="theme-toggle" aria-pressed="false" aria-label="Basculer thème">
+          <span class="sun">☀️</span><span class="moon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content" id="main">
+    <section class="hero">
+      <h2 class="hero-title">Galerie de produits</h2>
+      <p class="hero-sub">3 cartes produit, animations en fondu et thème clair / sombre — HTML, CSS et JS seulement.</p>
+    </section>
+
+    <section class="gallery" aria-label="Galerie produits">
+      <article class="card" tabindex="0">
+        <div class="card-media" style="background-image:url('https://picsum.photos/id/1015/800/600');" aria-hidden="true"></div>
+        <div class="card-body">
+          <h3 class="card-title">Casque Sans Fil</h3>
+          <p class="card-desc">Son riche, longue autonomie et confort supérieur.</p>
+          <div class="card-meta">
+            <span class="price">129€</span>
+            <button class="btn btn-primary">Voir</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0">
+        <div class="card-media" style="background-image:url('https://picsum.photos/id/1040/800/600');" aria-hidden="true"></div>
+        <div class="card-body">
+          <h3 class="card-title">Montre Connectée</h3>
+          <p class="card-desc">Suivi santé, notifications et design élégant.</p>
+          <div class="card-meta">
+            <span class="price">199€</span>
+            <button class="btn btn-primary">Voir</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0">
+        <div class="card-media" style="background-image:url('https://picsum.photos/id/1027/800/600');" aria-hidden="true"></div>
+        <div class="card-body">
+          <h3 class="card-title">Enceinte Bluetooth</h3>
+          <p class="card-desc">Puissante, compacte et résistante à l'eau.</p>
+          <div class="card-meta">
+            <span class="price">89€</span>
+            <button class="btn btn-primary">Voir</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> Mouhamed Sene — Galerie démo</small>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
